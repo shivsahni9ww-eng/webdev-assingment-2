@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Shiv Sahni</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f4f4;
+      color: #222222;
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: #004db3;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom: 1px solid #cccccc;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 25px;
+      color: #222222;
+    }
+
+    .avatar {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      margin: 0 auto 25px;
+      display: block;
+    }
+
+    .about-text {
+      font-size: 14px;
+      color: #555555;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .skills-table {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #f9f9f9;
+      font-size: 14px;
+    }
+
+    .skills-table th,
+    .skills-table td {
+      border: 1px solid #004db3;
+      padding: 10px;
+      text-align: center;
+      width: 50%;
+    }
+
+    .skills-table th {
+      background-color: #004db3;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    .project-card {
+      background-color: #ffffff;
+      border: 1px solid #dddddd;
+      border-radius: 6px;
+      max-width: 600px;
+      margin: 0 auto 20px;
+      padding: 25px 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    }
+
+    .project-card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+      color: #222222;
+    }
+
+    .project-card p {
+      font-size: 13px;
+      color: #555555;
+    }
+
+    .contact-table {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: #f9f9f9;
+      font-size: 14px;
+    }
+
+    .contact-table td {
+      border: 1px solid #004db3;
+      padding: 10px;
+    }
+
+    .contact-table td:first-child {
+      width: 30%;
+      text-align: center;
+      color: #333333;
+    }
+
+    .contact-table td:last-child {
+      width: 70%;
+      text-align: left;
+      padding-left: 35px;
+    }
+
+    .contact-table input,
+    .contact-table textarea {
+      width: 85%;
+      padding: 6px 8px;
+      border: 1px solid #777777;
+      border-radius: 2px;
+      font-family: inherit;
+      font-size: 13px;
+    }
+
+    .contact-table textarea {
+      height: 55px;
+      resize: vertical;
+    }
+
+    .submit-cell {
+      text-align: center !important;
+      padding-left: 10px !important;
+    }
+
+    .btn-send {
+      background-color: #004db3;
+      color: #ffffff;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 0;
+      width: 180px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .btn-send:hover {
+      background-color: #003a8c;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 15px;
+      right: 15px;
+      background-color: #004db3;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .back-to-top:hover {
+      background-color: #003a8c;
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <section id="about">
+    <h2>About Me</h2>
+<img src="file:///C:/Users/shivs/Downloads/my-profile-svgrepo-com.svg" alt="">
+<p class="about-text">
+      Hello! My name is Shiv Sahni. I am a student at KR Mangalam University, learning web development, and this is my first portfolio website.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <table class="skills-table">
+      <thead>
+        <tr>
+          <th>Skill</th>
+          <th>Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTML</td>
+          <td>Beginner</td>
+        </tr>
+        <tr>
+          <td>CSS</td>
+          <td>Beginner</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Learning</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-card">
+      <h3>Project 1</h3>
+      <p>A simple HTML &amp; CSS webpage.</p>
+    </div>
+    <div class="project-card">
+      <h3>Project 2</h3>
+      <p>Another awesome mini project.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+      <table class="contact-table">
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td><input type="text" id="name" name="name" placeholder="Enter your name" required /></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email:</label></td>
+          <td><input type="email" id="email" name="email" placeholder="Enter your email" required /></td>
+        </tr>
+        <tr>
+          <td><label for="message">Message:</label></td>
+          <td><textarea id="message" name="message" placeholder="Write your message" required></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="submit-cell">
+            <button type="submit" class="btn-send">Send</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </section>
+  <a href="#top" class="back-to-top">&uarr; Back to Top</a>
+
+</body>
+</html>
